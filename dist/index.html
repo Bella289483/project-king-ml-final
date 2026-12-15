@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243b">
+  <meta name="description" content="Bring an apple to Mori, Lumen, or Elio and open a Christmas letter from him.">
+  <title>Project King · Christmas Gift Exchange</title>
+  <link rel="stylesheet" href="assets/apple-scene.css?v=story">
+  <link rel="stylesheet" href="assets/letters/paper.css?v=2">
+  <link rel="stylesheet" href="assets/winter.css">
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-crown" viewBox="0 0 24 24"><path d="M4.5 17 2.7 7.3l5.8 4L12 4l3.5 7.3 5.8-4L19.5 17zM5 20h14"/><path fill="currentColor" stroke="none" d="m12 10 .9 2.1 1.8.9-1.8.9L12 16l-.9-2.1-1.8-.9 1.8-.9Z"/><circle cx="2.4" cy="6.3" r=".8"/><circle cx="21.6" cy="6.3" r=".8"/><circle cx="12" cy="3" r=".8"/></symbol>
+    <symbol id="i-present" viewBox="0 0 24 24"><path d="M4 12v9h16v-9M2.5 8.5h19V12h-19zM12 9v12M12 8C7 9 4.2 7.4 5.6 4.8S11 4.4 12 8Zm0 0c5 1 7.8-.6 6.4-3.2S13 4.4 12 8Z"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path transform="rotate(0 12 12)" d="M12 1.5V12M9.1 4l2.9 2.6L14.9 4"/><path transform="rotate(60 12 12)" d="M12 1.5V12M9.1 4l2.9 2.6L14.9 4"/><path transform="rotate(120 12 12)" d="M12 1.5V12M9.1 4l2.9 2.6L14.9 4"/><path transform="rotate(180 12 12)" d="M12 1.5V12M9.1 4l2.9 2.6L14.9 4"/><path transform="rotate(240 12 12)" d="M12 1.5V12M9.1 4l2.9 2.6L14.9 4"/><path transform="rotate(300 12 12)" d="M12 1.5V12M9.1 4l2.9 2.6L14.9 4"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 0c1.45 9.2 2.8 10.55 12 12-9.2 1.45-10.55 2.8-12 12C10.55 14.8 9.2 13.45 0 12 9.2 10.55 10.55 9.2 12 0Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="2.8" d="M8.5 5v14M15.5 5v14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4v16l14-8Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14.5" rx="2.4"/><path d="m7 6 2-3h6l2 3"/><circle cx="12" cy="13" r="4.2"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="2.5" y="3" width="19" height="18" rx="2"/><circle cx="8" cy="9" r="1.9"/><path d="m3 18 4-4 3 2 6-6 5 5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="1.8"/><path d="m2.5 5.5 8.5 7a1.8 1.8 0 0 0 2 0l8.5-7M3 19l6.3-7.6M21 19l-6.3-7.6"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="1.3"/><path d="M12.5 8v8m3-4.5h4m-4 3h3"/><path fill="currentColor" stroke="none" d="m7.2 7.5 1 3.5 2.7 1-2.7 1-1 3.5-1-3.5-2.7-1 2.7-1Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path stroke-width="2" d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 60 28"><path d="M1 23C13 14 28 10 49 9M15 15Q23 17 34 23M26 12Q30 7 35 4"/><g fill="currentColor" stroke="none"><path d="M6 20q1-9 8-12-1 8-8 12m10-5Q19 5 25 4q-3 8-9 11m4 2q-9 8-14 5 5-5 14-5m10 3q-7 6-12 4 4-5 12-4m3-11Q40 1 47 2q-3 6-14 7m1 2q6-2 12 4-8 1-12-4M46 9q6-5 12-2-2 5-12 2"/><circle cx="29" cy="13.5" r="2"/><circle cx="34" cy="16" r="2"/><circle cx="29" cy="4" r="1.8"/></g></symbol>
+  </svg>
+  <nav class="side-nav" aria-label="Main navigation">
+    <a class="brand-mark" href="#home" aria-label="Project King home"><svg class="icon" aria-hidden="true"><use href="#i-crown"/></svg>PROJECT KING</a>
+    <ul class="nav-list">
+      <li><a href="#home" aria-current="page">Home</a></li><li><a href="#characters">Characters</a></li>
+      <li><a href="#gift">Camera</a></li><li><a href="#letters">Letters</a></li>
+    </ul>
+  </nav>
+  <div class="page">
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-video-frame">
+          <video class="hero-video" id="hero-video" muted loop playsinline preload="metadata" poster="assets/snowglobe-scene.webp" aria-label="Three characters building a snowman inside a snow globe">
+            <source src="assets/snowglobe-loop.mp4" type="video/mp4">
+          </video>
+          <div class="hero-video-repair" aria-hidden="true"></div>
+          <button class="surprise surprise-red" type="button" data-wish="red" aria-label="Unwrap a Christmas wish" title="Unwrap a Christmas wish"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></button>
+          <button class="surprise surprise-white" type="button" data-wish="white" aria-label="Peek inside the little gift" title="Peek inside the little gift"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></button>
+        </div>
+        <div class="hero-copy">
+          <h1>Who is your <em>apple</em> for?</h1>
+          <p>Give an apple and unwrap a Christmas letter.</p>
+          <div class="hero-actions"><a class="button gold" href="#characters"><svg class="icon" aria-hidden="true"><use href="#i-present"/></svg>Choose a character</a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="snowfall" id="snowfall"></div></div>
+      </section>
+
+      <audio id="christmas-music" src="assets/winter-wishes.mp3" loop preload="none"></audio>
+      <div class="snowglobe-controls" role="group" aria-label="Music and animation">
+        <button class="snow-control" id="snow-toggle" type="button" aria-label="Pause snowfall" title="Pause snowfall" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg></button>
+        <button class="snow-control" id="video-toggle" type="button" aria-label="Pause animation" title="Pause animation" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+        <button class="snow-control" id="music-toggle" type="button" aria-label="Play Christmas music" title="Play We Wish You a Merry Christmas" aria-pressed="false" aria-controls="christmas-music">
+          <svg class="music-note" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M9 18V6l11-2v12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            <ellipse cx="6.5" cy="18.4" rx="3.4" ry="2.7" transform="rotate(-18 6.5 18.4)"/>
+            <ellipse cx="17.5" cy="16.4" rx="3.4" ry="2.7" transform="rotate(-18 17.5 16.4)"/>
+          </svg>
+          <svg class="music-bars" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <path d="M4.5 8v8"/><path d="M9.5 4v16"/><path d="M14.5 6v12"/><path d="M19.5 9v6"/>
+          </svg>
+        </button>
+      </div>
+
+      <section class="chapter" id="characters" aria-labelledby="choose-title">
+        <div class="scene-inner">
+          <div class="flourish" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg></div>
+          <h2 id="choose-title">Choose a character</h2>
+          <div class="characters-grid">
+            <button class="character-card" type="button" data-character="mori" aria-pressed="false" aria-haspopup="dialog">
+              <span class="character-image-wrap"><img src="assets/mori.webp" width="640" height="960" loading="lazy" alt=""></span>
+              <span class="card-seal" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+              <span class="character-name">Mori</span>
+              <span class="character-detail">He remembers how you take your tea.</span>
+              <span class="card-action">Choose Mori</span>
+            </button>
+            <button class="character-card" type="button" data-character="lumen" aria-pressed="false" aria-haspopup="dialog">
+              <span class="character-image-wrap"><img src="assets/lumen.webp" width="640" height="960" loading="lazy" alt=""></span>
+              <span class="card-seal" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+              <span class="character-name">Lumen</span>
+              <span class="character-detail">He saves you the quiet seat by the window.</span>
+              <span class="card-action">Choose Lumen</span>
+            </button>
+            <button class="character-card" type="button" data-character="elio" aria-pressed="false" aria-haspopup="dialog">
+              <span class="character-image-wrap"><img src="assets/elio.webp" width="640" height="960" loading="lazy" alt=""></span>
+              <span class="card-seal" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+              <span class="character-name">Elio</span>
+              <span class="character-detail">He climbs the tree to fix one last light.</span>
+              <span class="card-action">Choose Elio</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter gift-section apple-gift" id="gift" aria-labelledby="gift-title">
+        <div class="scene-inner">
+          <div class="flourish" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg></div>
+          <h2 id="gift-title">An apple for <span id="gift-copy-name">Mori</span></h2>
+          <div class="exchange">
+            <div class="gift-copy">
+              <div class="companion">
+                <img id="gift-portrait" src="assets/mori.webp" alt="Mori" loading="lazy">
+                <p class="speech" id="gift-voice" aria-live="polite"></p>
+              </div>
+              <a class="recipient-link" href="#characters">Change character</a>
+            </div>
+            <div class="apple-camera-panel">
+              <div class="apple-stage">
+                <video id="camera" autoplay playsinline muted aria-label="Live camera preview" hidden></video>
+                <img id="apple-photo-preview" alt="Your selected photo" hidden>
+                <div class="apple-idle" id="camera-idle">
+                  <span class="apple-motif" aria-hidden="true"></span>
+                  <p id="stage-prompt">Show Mori your apple</p>
+                  <p id="apple-tip">Use your camera or choose a photo.</p>
+                </div>
+                <span class="viewfinder" aria-hidden="true"></span>
+                <div class="glints" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></div>
+              </div>
+              <div class="apple-controls">
+                <button class="apple-action" id="camera-button" type="button"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg><span>Turn on camera</span></button>
+                <button class="apple-action photo-choice" id="choose-photo" type="button"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>Choose a photo</button>
+                <input id="apple-file" type="file" accept="image/*" hidden>
+                <a class="apple-action" id="see-envelope" href="#letters" hidden><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>View envelope</span></a>
+                <p id="camera-status" role="status">Images stay on your device.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="letters" aria-labelledby="letters-title">
+        <h2 class="letters-heading" id="letters-title">A letter for you</h2>
+        <div class="envelope-view" id="envelope-view">
+          <button class="mail-envelope" id="mail-envelope" type="button" aria-label="Open the envelope from Mori" aria-describedby="mail-caption" disabled>
+            <span class="mail-insert" aria-hidden="true"></span>
+            <span class="mail-fold" aria-hidden="true"></span>
+            <span class="mail-seal" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg></span>
+            <span class="mail-from" id="mail-from">From Mori</span>
+          </button>
+          <p class="mail-caption" id="mail-caption">Show Mori an apple to receive this letter.</p>
+          <a class="mail-link" id="mail-link" href="#gift">Show an apple</a>
+        </div>
+        <article class="letter-sheet" id="letter-sheet" aria-label="A Christmas letter from your chosen character" hidden>
+          <div class="letter-bow" aria-hidden="true"><span></span></div>
+          <div class="letter-sheet-grid">
+            <figure class="letter-portrait">
+              <img id="letter-portrait" src="assets/mori.webp" loading="lazy" alt="Mori">
+              <figcaption id="letter-portrait-name">Mori</figcaption>
+            </figure>
+            <div class="letter-copy">
+              <p class="letter-date" id="letter-date">A WINTER LETTER · DECEMBER 25</p>
+              <p class="letter-salutation" id="letter-salutation">Dear friend,</p>
+              <p class="letter-message" id="letter-message" tabindex="-1" aria-live="polite" aria-atomic="true"></p>
+              <p class="letter-signoff"><span id="letter-closing">With warmth,</span><b id="letter-signature">Mori</b></p>
+              <details id="letter-sent" hidden>
+                <summary>Your letter</summary>
+                <p id="letter-original" dir="auto"></p>
+              </details>
+              <div class="letter-history" id="letter-history" hidden>
+                <button type="button" id="letter-earlier">Earlier</button>
+                <span id="letter-position"></span>
+                <button type="button" id="letter-later">Newer</button>
+              </div>
+              <button class="letter-writeback" id="letter-compose-toggle" type="button" aria-expanded="false" aria-controls="letter-compose">Write Back</button>
+              <button type="button" class="postcard-link" id="view-card" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg>Christmas card</button>
+              <a class="recipient-link" id="next-recipient" href="#characters">Choose another character</a>
+            </div>
+          </div>
+          <div class="letter-compose" id="letter-compose" hidden>
+                <label for="letter-input" id="letter-to">To Mori</label>
+                <textarea id="letter-input" maxlength="500" rows="4" placeholder="Write a few words to Mori…" dir="auto"></textarea>
+                <div class="letter-compose-actions">
+                  <button id="letter-send" type="button">Read reply</button>
+                  <small class="letter-footnote">Write in English or Chinese. Your note stays in this tab. Your device picks a reply from prewritten lines. Nothing is sent.</small>
+                </div>
+          </div>
+          <div class="letter-envelope" aria-hidden="true"><span class="letter-seal"><svg class="icon" aria-hidden="true"><use href="#i-snow"/></svg></span></div>
+        </article>
+      </section>
+
+    </main>
+    <footer><span>Project King · Christmas Gift Exchange</span><span><a href="#home">Back to the snow globe</a></span></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog id="encounter" aria-labelledby="encounter-name" aria-describedby="encounter-line">
+    <button type="button" class="dismiss" aria-label="Close" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="encounter-inner">
+      <div class="encounter-picture"><img id="encounter-image" alt=""></div>
+      <div class="encounter-copy">
+        <div class="flourish" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg></div>
+        <h2 id="encounter-name"></h2>
+        <p id="encounter-line"></p>
+        <a class="button wine" id="encounter-go" href="#gift">Show him your gift</a>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="keepsake" aria-label="Your Christmas card">
+    <button type="button" class="dismiss" aria-label="Close" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div id="card-preview" role="status"></div>
+    <a class="button gold" id="save-card" hidden>Save Christmas card</a>
+  </dialog>
+  <script src="assets/winter.js"></script>
+  <script src="assets/christmas-music.js"></script>
+  <script src="assets/apple-detector.js"></script>
+  <script src="assets/apple-exchange.js?v=winter13"></script>
+</body>
+</html>
