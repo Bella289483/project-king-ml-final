@@ -1,3 +1,7 @@
+/* Apple detection uses the bundled COCO-SSD model and TensorFlow.js runtime.
+   COCO-SSD source at https://github.com/tensorflow/tfjs-models/tree/master/coco-ssd
+   TensorFlow.js source at https://github.com/tensorflow/tfjs */
+
 /* After AppleDetector.load(), call detect(video) or detectPhoto(decodedImage).
    Both return {score, bbox} in source pixels for a detected apple, or null. */
 (() => {
